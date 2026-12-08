@@ -14,3 +14,6 @@ class Solution {
         return maxWealth;
     }
 }
+
+// TC: O(m × n), where m = customers and n = banks.
+// SC: O(1) only few variables used.
